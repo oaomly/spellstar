@@ -1,0 +1,173 @@
+{
+  "grade": 1,
+  "week": 12,
+  "title": "Grade 1 · Week 12",
+  "words": [
+    {
+      "id": "g1w12-twenty-one",
+      "word": "twenty-one",
+      "def": "The number that comes after twenty.",
+      "sentence": "My uncle is twenty-one years old.",
+      "img": "",
+      "emoji": "🔢",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": []
+    },
+    {
+      "id": "g1w12-kick",
+      "word": "kick",
+      "def": "To hit something with your foot.",
+      "sentence": "He gave the ball a big kick.",
+      "img": "",
+      "emoji": "⚽",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈkik",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/k/kick0001.mp3",
+      "partOfSpeech": "verb",
+      "usage": [
+        "kick a ball",
+        "kick a habit"
+      ]
+    },
+    {
+      "id": "g1w12-feeling",
+      "word": "feeling",
+      "def": "Something you feel inside, like happy or sad.",
+      "sentence": "I had a happy feeling all day.",
+      "img": "",
+      "emoji": "💗",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfē-liŋ",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/f/feelin01.mp3",
+      "partOfSpeech": "noun",
+      "usage": [
+        "a feeling of cold",
+        "a feeling of pain",
+        "a feeling of joy"
+      ]
+    },
+    {
+      "id": "g1w12-swing",
+      "word": "swing",
+      "def": "A seat that hangs on ropes for children to swing on.",
+      "sentence": "She likes to swing high at the playground.",
+      "img": "",
+      "emoji": "🛝",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈswiŋ",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/swing001.mp3",
+      "partOfSpeech": "verb",
+      "usage": [
+        "I swung the bat.",
+        "The door swung open.",
+        "Monkeys can swing from branch to branch."
+      ]
+    },
+    {
+      "id": "g1w12-doll",
+      "word": "doll",
+      "def": "A toy shaped like a person.",
+      "sentence": "The little girl hugged her doll.",
+      "img": "",
+      "emoji": "🎎",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈdäl",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/d/doll0001.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w12-twenty",
+      "word": "twenty",
+      "def": "The number that comes after nineteen.",
+      "sentence": "There are twenty crayons in the box.",
+      "img": "",
+      "emoji": "🔢",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈtwen-tē",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/t/twenty02.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "One dollar equals twenty nickels."
+      ]
+    },
+    {
+      "id": "g1w12-jump",
+      "word": "jump",
+      "def": "To push yourself up off the ground with your legs.",
+      "sentence": "The frog can jump very high.",
+      "img": "",
+      "emoji": "🦘",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈjəmp",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/j/jump0001.mp3",
+      "partOfSpeech": "verb",
+      "usage": [
+        "Our dog tried to jump the fence.",
+        "The sudden noise made me jump.",
+        "Are you trying to make hash out of little Willie with all five of you jumping on him at once?"
+      ]
+    },
+    {
+      "id": "g1w12-sad",
+      "word": "sad",
+      "def": "Feeling unhappy.",
+      "sentence": "She felt sad when her balloon popped.",
+      "img": "",
+      "emoji": "😢",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈsad",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/sad00001.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "I'm sad that you're leaving.",
+        "The dog had sad eyes.",
+        "sad news"
+      ]
+    },
+    {
+      "id": "g1w12-bike",
+      "word": "bike",
+      "def": "A two-wheeled ride you move by pushing the pedals.",
+      "sentence": "She rode her bike to school.",
+      "img": "",
+      "emoji": "🚲",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈbīk",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/b/bike0001.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w12-man-made",
+      "word": "man-made",
+      "def": "Made by people, not by nature.",
+      "sentence": "A plastic cup is a man-made thing.",
+      "img": "",
+      "emoji": "🏗️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈman-ˈmād",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "a man-made lake"
+      ]
+    }
+  ]
+}
