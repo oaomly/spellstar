@@ -1,0 +1,173 @@
+{
+  "grade": 1,
+  "week": 13,
+  "title": "Grade 1 · Week 13",
+  "words": [
+    {
+      "id": "g1w13-jump",
+      "word": "jump",
+      "def": "To push yourself up off the ground with your legs.",
+      "sentence": "The frog can jump very high.",
+      "img": "",
+      "emoji": "🦘",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈjəmp",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/j/jump0001.mp3",
+      "partOfSpeech": "verb",
+      "usage": [
+        "Our dog tried to jump the fence.",
+        "The sudden noise made me jump.",
+        "Are you trying to make hash out of little Willie with all five of you jumping on him at once?"
+      ]
+    },
+    {
+      "id": "g1w13-physical",
+      "word": "physical",
+      "def": "About the body or moving around.",
+      "sentence": "Running is a fun physical activity.",
+      "img": "",
+      "emoji": "💪",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfi-zi-kəl",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/p/physic02.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "A stallion with a wonderful physical perfection …",
+        "physical objects"
+      ]
+    },
+    {
+      "id": "g1w13-twenty-one",
+      "word": "twenty-one",
+      "def": "The number that comes after twenty.",
+      "sentence": "My uncle is twenty-one years old.",
+      "img": "",
+      "emoji": "21",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": []
+    },
+    {
+      "id": "g1w13-doll",
+      "word": "doll",
+      "def": "A toy shaped like a person.",
+      "sentence": "The little girl hugged her doll.",
+      "img": "",
+      "emoji": "🎎",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈdäl",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/d/doll0001.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w13-look",
+      "word": "look",
+      "def": "To use your eyes to see something.",
+      "sentence": "Look at the pretty rainbow!",
+      "img": "",
+      "emoji": "👀",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈlu̇k",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/l/look0001.mp3",
+      "partOfSpeech": "verb",
+      "usage": [
+        "Look before you cross.",
+        "Look in the mirror.",
+        "Look at the map."
+      ]
+    },
+    {
+      "id": "g1w13-feeling",
+      "word": "feeling",
+      "def": "Something you feel inside, like happy or sad.",
+      "sentence": "I had a happy feeling all day.",
+      "img": "",
+      "emoji": "💗",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfē-liŋ",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/f/feelin01.mp3",
+      "partOfSpeech": "noun",
+      "usage": [
+        "a feeling of cold",
+        "a feeling of pain",
+        "a feeling of joy"
+      ]
+    },
+    {
+      "id": "g1w13-thirty",
+      "word": "thirty",
+      "def": "The number that comes after twenty-nine.",
+      "sentence": "There are thirty days in June.",
+      "img": "",
+      "emoji": "30",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈthər-tē",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/t/thirty01.mp3",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "g1w13-sad",
+      "word": "sad",
+      "def": "Feeling unhappy.",
+      "sentence": "She felt sad when her balloon popped.",
+      "img": "",
+      "emoji": "😢",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈsad",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/sad00001.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "I'm sad that you're leaving.",
+        "The dog had sad eyes.",
+        "sad news"
+      ]
+    },
+    {
+      "id": "g1w13-desk",
+      "word": "desk",
+      "def": "A table where you sit to read or write.",
+      "sentence": "She keeps her books on her desk.",
+      "img": "",
+      "emoji": "🪑",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈdesk",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/d/desk0001.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w13-body",
+      "word": "body",
+      "def": "All the parts of a person or animal.",
+      "sentence": "Wash your whole body in the bath.",
+      "img": "",
+      "emoji": "🧍",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈbä-dē",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/b/body0001.mp3",
+      "partOfSpeech": "noun",
+      "usage": [
+        "the human body",
+        "The resort offered everything a body could want.",
+        "the body of a letter"
+      ]
+    }
+  ]
+}
