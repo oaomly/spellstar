@@ -26,6 +26,7 @@ export function ListenWriteGame() {
   const [phase, setPhase] = useState<Phase>('draw');
   const [ocrText, setOcrText] = useState<string | null>(null);
   const [note, setNote] = useState('');
+  const [erasing, setErasing] = useState(false);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const drawing = useRef(false);
@@ -40,6 +41,7 @@ export function ListenWriteGame() {
     setPhase('draw');
     setOcrText(null);
     setNote('');
+    setErasing(false);
     clearCanvas();
     if (current) speak(current.word);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -68,9 +70,10 @@ export function ListenWriteGame() {
     const { x, y } = pos(e);
     ctx.beginPath();
     ctx.moveTo(x, y);
-    ctx.lineWidth = 8;
     ctx.lineCap = 'round';
-    ctx.strokeStyle = '#2D2A5E';
+    // Eraser = paint with the white background over the ink, with a fatter nib.
+    ctx.lineWidth = erasing ? 26 : 8;
+    ctx.strokeStyle = erasing ? '#ffffff' : '#2D2A5E';
   };
   const move = (e: React.PointerEvent<HTMLCanvasElement>) => {
     if (!drawing.current) return;
@@ -109,6 +112,13 @@ export function ListenWriteGame() {
     }
     setResults((r) => [...r, { word: current.word, correct }]);
     setTimeout(() => setQ((n) => n + 1), 700);
+  };
+
+  // "I got it right" is a self-report, not verified by OCR — advance to the next
+  // word but do NOT add to the score (only OCR-confirmed answers earn a point).
+  const selfReport = () => {
+    setResults((r) => [...r, { word: current.word, correct: false }]);
+    setTimeout(() => setQ((n) => n + 1), 500);
   };
 
   // "Try again" — redo the SAME word: reset to a blank canvas and re-speak it,
@@ -172,8 +182,8 @@ export function ListenWriteGame() {
         <div className="canvas-wrap">
           <canvas
             ref={canvasRef}
-            width={480}
-            height={200}
+            width={720}
+            height={220}
             className="write-canvas"
             onPointerDown={start}
             onPointerMove={move}
@@ -188,6 +198,13 @@ export function ListenWriteGame() {
           </button>
           {phase === 'draw' && (
             <>
+              <button
+                className="tool-btn"
+                style={erasing ? { background: 'var(--yellow-light)', borderColor: 'var(--yellow)' } : undefined}
+                onClick={() => setErasing((v) => !v)}
+              >
+                {erasing ? '🩹 Erasing' : '🩹 Erase'}
+              </button>
               <button className="btn btn-primary btn-sm" onClick={check}>
                 ✓ Check my writing
               </button>
@@ -212,7 +229,7 @@ export function ListenWriteGame() {
               <>
                 <p className="phonics-hint">Compare with what you wrote — did you get it right?</p>
                 <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 12 }}>
-                  <button className="btn btn-green" onClick={() => record(true)}>
+                  <button className="btn btn-green" onClick={selfReport}>
                     ✅ I got it right
                   </button>
                   <button className="btn btn-danger" onClick={retry}>
