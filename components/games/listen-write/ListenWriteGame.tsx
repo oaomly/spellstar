@@ -193,11 +193,11 @@ export function ListenWriteGame() {
         </div>
 
         <div className="canvas-toolbar">
-          <button className="tool-btn" onClick={clearCanvas} disabled={phase !== 'draw'}>
-            🧽 Clear
-          </button>
           {phase === 'draw' && (
             <>
+              <button className="tool-btn" onClick={clearCanvas}>
+                🧽 Clear
+              </button>
               <button
                 className="tool-btn"
                 style={erasing ? { background: 'var(--yellow-light)', borderColor: 'var(--yellow)' } : undefined}
@@ -210,6 +210,16 @@ export function ListenWriteGame() {
               </button>
               <button className="btn btn-secondary btn-sm" onClick={showAnswerOnly}>
                 👀 Show word
+              </button>
+            </>
+          )}
+          {phase === 'revealed' && !(ocrText && ocrText === current.word.toLowerCase()) && (
+            <>
+              <button className="btn btn-green btn-sm" onClick={selfReport}>
+                ✅ I got it right
+              </button>
+              <button className="btn btn-danger btn-sm" onClick={retry}>
+                🔁 Try again
               </button>
             </>
           )}
@@ -226,17 +236,7 @@ export function ListenWriteGame() {
             )}
             <div className="reveal-word">{current.word}</div>
             {!(ocrText && ocrText === current.word.toLowerCase()) && (
-              <>
-                <p className="phonics-hint">Compare with what you wrote — did you get it right?</p>
-                <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 12 }}>
-                  <button className="btn btn-green" onClick={selfReport}>
-                    ✅ I got it right
-                  </button>
-                  <button className="btn btn-danger" onClick={retry}>
-                    🔁 Try again
-                  </button>
-                </div>
-              </>
+              <p className="phonics-hint">Compare with what you wrote — did you get it right?</p>
             )}
           </div>
         )}
