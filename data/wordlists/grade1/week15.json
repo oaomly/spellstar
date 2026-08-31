@@ -1,0 +1,167 @@
+{
+  "grade": 1,
+  "week": 15,
+  "title": "Grade 1 · Week 15",
+  "words": [
+    {
+      "id": "g1w15-arm",
+      "word": "arm",
+      "def": "The part of your body between your shoulder and your hand.",
+      "sentence": "He hurt his arm playing football.",
+      "img": "",
+      "emoji": "💪",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈärm",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/a/arm00001.mp3",
+      "partOfSpeech": "noun",
+      "usage": [
+        "an arm of the sea",
+        "the arm of a chair",
+        "the long arm of the law"
+      ]
+    },
+    {
+      "id": "g1w15-leg",
+      "word": "leg",
+      "def": "The part of your body you use to stand and walk.",
+      "sentence": "The bird stood on one leg.",
+      "img": "",
+      "emoji": "🦵",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈleg",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/l/leg00001.mp3",
+      "partOfSpeech": "noun",
+      "usage": [
+        "the legs of a table",
+        "We started the first leg of our trip."
+      ]
+    },
+    {
+      "id": "g1w15-red",
+      "word": "red",
+      "def": "The colour of strawberries and fire trucks.",
+      "sentence": "She has a red umbrella.",
+      "img": "",
+      "emoji": "🟥",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈred",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/r/red00001.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "a red light",
+        "His face was red."
+      ]
+    },
+    {
+      "id": "g1w15-eraser",
+      "word": "eraser",
+      "def": "A small rubber that removes pencil marks.",
+      "sentence": "I used an eraser to fix my mistake.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI0VFRjBGRiIvPjxnIHRyYW5zZm9ybT0icm90YXRlKC0xOCA1MCA1MCkiPjxyZWN0IHg9IjI2IiB5PSIzNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iI0YwNjI5MiIvPjxyZWN0IHg9IjI2IiB5PSIzNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI0Y4QkJEMCIvPjxsaW5lIHgxPSIyNiIgeTE9IjQ5IiB4Mj0iNzQiIHkyPSI0OSIgc3Ryb2tlPSIjQzIxODVCIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48L3N2Zz4=",
+      "emoji": "🧽",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": []
+    },
+    {
+      "id": "g1w15-food",
+      "word": "food",
+      "def": "Things we eat to grow and stay healthy.",
+      "sentence": "We buy food at the market.",
+      "img": "",
+      "emoji": "🍽️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfüd",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/f/food0001.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w15-black",
+      "word": "black",
+      "def": "The darkest colour, like the night sky.",
+      "sentence": "She wore black shoes to school.",
+      "img": "",
+      "emoji": "⬛",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈblak",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/b/black001.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "a black night",
+        "in a black mood",
+        "a black look"
+      ]
+    },
+    {
+      "id": "g1w15-fifty",
+      "word": "fifty",
+      "def": "The number that comes after forty-nine.",
+      "sentence": "There are fifty stars on the flag.",
+      "img": "",
+      "emoji": "50",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfif-tē",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/f/fifty001.mp3",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "g1w15-forty",
+      "word": "forty",
+      "def": "The number that comes after thirty-nine.",
+      "sentence": "My dad is forty years old.",
+      "img": "",
+      "emoji": "40",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfȯr-tē",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/f/forty001.mp3",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "g1w15-emotional",
+      "word": "emotional",
+      "def": "Having strong feelings, like happy, sad, or excited.",
+      "sentence": "The movie had an emotional ending.",
+      "img": "",
+      "emoji": "🎭",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "i-ˈmō-shə-nᵊl",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/e/emotio02.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "an emotional upset",
+        "He gets emotional at weddings.",
+        "an emotional speech"
+      ]
+    },
+    {
+      "id": "g1w15-blackboard",
+      "word": "blackboard",
+      "def": "A dark board you write on with chalk at school.",
+      "sentence": "The teacher wrote on the blackboard.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI0VFRjBGRiIvPjxyZWN0IHg9IjgiIHk9IjE4IiB3aWR0aD0iODQiIGhlaWdodD0iNTgiIHJ4PSI1IiBmaWxsPSIjQjU4MzVBIi8+PHJlY3QgeD0iMTMiIHk9IjIzIiB3aWR0aD0iNzQiIGhlaWdodD0iNDgiIHJ4PSIyIiBmaWxsPSIjMkU1RDRFIi8+PHRleHQgeD0iNTAiIHk9IjU1IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFCQzwvdGV4dD48cmVjdCB4PSIzMCIgeT0iNzYiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iIzhBNjI0MiIvPjwvc3ZnPg==",
+      "emoji": "🏫",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈblak-ˌbȯrd",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/b/blackb04.mp3",
+      "partOfSpeech": "noun"
+    }
+  ]
+}
