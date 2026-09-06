@@ -1,0 +1,144 @@
+{
+  "grade": 1,
+  "week": 16,
+  "title": "Grade 1 · Week 16",
+  "words": [
+    {
+      "id": "g1w16-lemon",
+      "word": "lemon",
+      "def": "A sour yellow fruit.",
+      "sentence": "She squeezed a lemon into her drink.",
+      "img": "",
+      "emoji": "🍋",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈle-mən",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/l/lemon001.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w16-fifty",
+      "word": "fifty",
+      "def": "The number that comes after forty-nine.",
+      "sentence": "There are fifty stars on the flag.",
+      "img": "",
+      "emoji": "50",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfif-tē",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/f/fifty001.mp3",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "g1w16-crayon",
+      "word": "crayon",
+      "def": "A coloured wax stick for drawing.",
+      "sentence": "He coloured the sun with a yellow crayon.",
+      "img": "",
+      "emoji": "🖍️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈkrā-ˌän",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/c/crayon01.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w16-arms",
+      "word": "arms",
+      "def": "The two parts of your body between your shoulders and hands.",
+      "sentence": "She stretched her arms up high.",
+      "img": "",
+      "emoji": "💪",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": []
+    },
+    {
+      "id": "g1w16-taller",
+      "word": "taller",
+      "def": "More tall than someone or something else.",
+      "sentence": "My brother is taller than me.",
+      "img": "",
+      "emoji": "📏",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": []
+    },
+    {
+      "id": "g1w16-food",
+      "word": "food",
+      "def": "Things we eat to grow and stay healthy.",
+      "sentence": "We buy food at the market.",
+      "img": "",
+      "emoji": "🍽️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈfüd",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/f/food0001.mp3",
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w16-running",
+      "word": "running",
+      "def": "Moving fast on your feet.",
+      "sentence": "The dog is running across the park.",
+      "img": "",
+      "emoji": "🏃",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": []
+    },
+    {
+      "id": "g1w16-eraser",
+      "word": "eraser",
+      "def": "A small rubber that removes pencil marks.",
+      "sentence": "I used an eraser to fix my mistake.",
+      "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI0VFRjBGRiIvPjxnIHRyYW5zZm9ybT0icm90YXRlKC0xOCA1MCA1MCkiPjxyZWN0IHg9IjI2IiB5PSIzNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iI0YwNjI5MiIvPjxyZWN0IHg9IjI2IiB5PSIzNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI0Y4QkJEMCIvPjxsaW5lIHgxPSIyNiIgeTE9IjQ5IiB4Mj0iNzQiIHkyPSI0OSIgc3Ryb2tlPSIjQzIxODVCIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvZz48L3N2Zz4=",
+      "emoji": "🧽",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": []
+    },
+    {
+      "id": "g1w16-green",
+      "word": "green",
+      "def": "The colour of grass and leaves.",
+      "sentence": "The frog is bright green.",
+      "img": "",
+      "emoji": "🟩",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈgrēn",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/g/green001.mp3",
+      "partOfSpeech": "adjective",
+      "usage": [
+        "a green shirt",
+        "green fields",
+        "a green salad"
+      ]
+    },
+    {
+      "id": "g1w16-night",
+      "word": "night",
+      "def": "The time when it is dark and people sleep.",
+      "sentence": "We saw stars in the night sky.",
+      "img": "",
+      "emoji": "🌃",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "pronMw": "ˈnīt",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/n/night001.mp3",
+      "partOfSpeech": "noun",
+      "usage": [
+        "We go bowling every Friday night.",
+        "His eyes were black as night."
+      ]
+    }
+  ]
+}
