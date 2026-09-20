@@ -1,0 +1,895 @@
+{
+  "grade": 1,
+  "semester": 1,
+  "title": "Grade 1 · Reading & Writing",
+  "activities": [
+    {
+      "id": "photo-hunt",
+      "title": "Photo hunt",
+      "icon": "🔍",
+      "kind": "mcq",
+      "instruction": "Look at the picture and choose the correct answer.",
+      "items": [
+        {
+          "prompt": "____ the notebook, please.",
+          "img": "/img/reading/test1-1.jpg",
+          "options": [
+            "Hold",
+            "Open",
+            "Put away"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "____ me the sharpener, please.",
+          "img": "/img/reading/test1-2.jpg",
+          "options": [
+            "Pass",
+            "Find",
+            "Pick up"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "____ the door, please.",
+          "img": "/img/reading/test1-3.jpg",
+          "options": [
+            "Clean",
+            "Wipe",
+            "Close"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "____ your ruler, please.",
+          "img": "/img/reading/test2-1.jpg",
+          "options": [
+            "Clean",
+            "Open",
+            "Take out"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "____ the ball, please.",
+          "img": "/img/reading/test2-2.jpg",
+          "options": [
+            "Kick",
+            "Throw",
+            "Pick up"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "____ your textbook to page 10, please.",
+          "img": "/img/reading/test2-3.jpg",
+          "options": [
+            "Pass",
+            "Open",
+            "Put away"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "Which instruction matches the picture?",
+          "img": "/img/reading/test2c-1.png",
+          "options": [
+            "Pick up the pencil, please.",
+            "Take out your eraser, please.",
+            "Arrange your books, please."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "Which instruction matches the picture?",
+          "img": "/img/reading/test2c-2.png",
+          "options": [
+            "Pick up the pencil, please.",
+            "Stand up, please.",
+            "Pass me a notebook, please."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "Which instruction matches the picture?",
+          "img": "/img/reading/test2c-3.png",
+          "options": [
+            "Put away your pencil case, please.",
+            "Arrange your books, please.",
+            "Take out your eraser, please."
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "Which instruction matches the picture?",
+          "img": "/img/reading/test2c-4.png",
+          "options": [
+            "Stand up, please.",
+            "Pick up the pencil, please.",
+            "Pass me a notebook, please."
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "Which instruction matches the picture?",
+          "img": "/img/reading/test2c-5.png",
+          "options": [
+            "Put away your pencil case, please.",
+            "Arrange your books, please.",
+            "Take out your eraser, please."
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "Which instruction matches the picture?",
+          "img": "/img/reading/test2c-6.png",
+          "options": [
+            "Pass me a notebook, please.",
+            "Stand up, please.",
+            "Pick up the pencil, please."
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "test3",
+      "kind": "match",
+      "title": "Test 3",
+      "instruction": "Drag the answer to the correct picture.",
+      "icon": "🙌",
+      "pairs": [
+        {
+          "label": "Sweep the floor, please.",
+          "img": "/img/reading/test3-1.png"
+        },
+        {
+          "label": "Colour the picture, please.",
+          "img": "/img/reading/test3-2.png"
+        },
+        {
+          "label": "Sit on the stool, please.",
+          "img": "/img/reading/test3-3.png"
+        },
+        {
+          "label": "Raise your left hand, please.",
+          "img": "/img/reading/test3-4.png"
+        },
+        {
+          "label": "Pass me a pair of scissors, please.",
+          "img": "/img/reading/test3-5.jpg"
+        },
+        {
+          "label": "Take out your notebook, please.",
+          "img": "/img/reading/test3-6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "test4",
+      "title": "Test 4",
+      "icon": "🖊️",
+      "kind": "fill",
+      "instruction": "Drag the answer to the blank.",
+      "items": [
+        {
+          "before": "Is it a pencil case? ",
+          "after": "",
+          "answer": "Yes, it is.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-1.jpg"
+        },
+        {
+          "before": "Is it a notebook? ",
+          "after": "",
+          "answer": "No, it is not.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-2.jpg"
+        },
+        {
+          "before": "Is it a chair? ",
+          "after": "",
+          "answer": "No, it is not.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-3.jpg"
+        },
+        {
+          "before": "Is it an eraser? ",
+          "after": "",
+          "answer": "No, it is not.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-4.jpg"
+        },
+        {
+          "before": "Is it a pen? ",
+          "after": "",
+          "answer": "Yes, it is.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-5.jpg"
+        },
+        {
+          "before": "Is it a ruler? ",
+          "after": "",
+          "answer": "No, it is not.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-6.jpg"
+        },
+        {
+          "before": "Is it a sharpener? ",
+          "after": "",
+          "answer": "Yes, it is.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-7.jpg"
+        },
+        {
+          "before": "Is it a coloured pencil? ",
+          "after": "",
+          "answer": "No, it is not.",
+          "options": [
+            "Yes, it is.",
+            "No, it is not."
+          ],
+          "img": "/img/reading/test4-8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "test5",
+      "title": "Test 5",
+      "icon": "🏸",
+      "kind": "bankfill",
+      "instruction": "Drag the answer to the blank.",
+      "items": [
+        {
+          "before": "I'm Tony. I can ",
+          "after": ".",
+          "answer": "play video games",
+          "img": "/img/reading/test5-1.png"
+        },
+        {
+          "before": "I'm Tina. I can ",
+          "after": ".",
+          "answer": "sew",
+          "img": "/img/reading/test5-2.png"
+        },
+        {
+          "before": "I'm Albert. I can ",
+          "after": ".",
+          "answer": "swim",
+          "img": "/img/reading/test5-3.png"
+        },
+        {
+          "before": "I'm Sarah. I can ",
+          "after": ".",
+          "answer": "skate",
+          "img": "/img/reading/test5-4.png"
+        },
+        {
+          "before": "I'm Dan. I can ",
+          "after": ".",
+          "answer": "play badminton",
+          "img": "/img/reading/test5-5.png"
+        }
+      ]
+    },
+    {
+      "id": "test6",
+      "title": "Test 6",
+      "icon": "✏️",
+      "kind": "cloze",
+      "instruction": "Read about Helen. Drag the right word into each blank.",
+      "img": "/img/reading/test6.jpg",
+      "text": "Helen is in her {}. Her {} is under her desk. She sits on a {}. Helen loves to write. She uses a {} to write. When she makes mistakes, she uses an {} to erase. Helen uses a {} to help her underline some words. When she needs to cut a piece of paper, she uses a pair of {}. They are sharp, so she has to be careful!",
+      "answers": [
+        "classroom",
+        "bag",
+        "chair",
+        "pencil",
+        "eraser",
+        "ruler",
+        "scissors"
+      ]
+    },
+    {
+      "id": "label-classroom",
+      "kind": "match",
+      "title": "Label the pictures",
+      "instruction": "Tap a word, then tap the picture it names.",
+      "icon": "🏷️",
+      "pairs": [
+        {
+          "label": "pencil",
+          "emoji": "✏️"
+        },
+        {
+          "label": "pen",
+          "emoji": "🖊️"
+        },
+        {
+          "label": "notebook",
+          "emoji": "📓"
+        },
+        {
+          "label": "ruler",
+          "emoji": "📏"
+        },
+        {
+          "label": "bag",
+          "emoji": "🎒"
+        },
+        {
+          "label": "chair",
+          "emoji": "🪑"
+        },
+        {
+          "label": "scissors",
+          "emoji": "✂️"
+        },
+        {
+          "label": "crayon",
+          "emoji": "🖍️"
+        }
+      ]
+    },
+    {
+      "id": "make-a-sentence",
+      "kind": "order",
+      "title": "Make a sentence",
+      "instruction": "Drag the words into the right order.",
+      "icon": "🔤",
+      "items": [
+        {
+          "words": [
+            "My",
+            "name",
+            "is",
+            "Andy"
+          ]
+        },
+        {
+          "words": [
+            "How",
+            "old",
+            "are",
+            "you"
+          ]
+        },
+        {
+          "words": [
+            "I",
+            "am",
+            "eight"
+          ]
+        },
+        {
+          "words": [
+            "Who",
+            "is",
+            "your",
+            "friend"
+          ]
+        },
+        {
+          "words": [
+            "Dina",
+            "is",
+            "my",
+            "friend"
+          ]
+        },
+        {
+          "words": [
+            "What",
+            "can",
+            "you",
+            "do"
+          ]
+        },
+        {
+          "words": [
+            "I",
+            "can",
+            "play",
+            "football"
+          ]
+        },
+        {
+          "words": [
+            "Open",
+            "your",
+            "bag",
+            "please"
+          ]
+        },
+        {
+          "words": [
+            "Sit",
+            "on",
+            "the",
+            "chair",
+            "please"
+          ]
+        },
+        {
+          "words": [
+            "Tidy",
+            "your",
+            "desk",
+            "please"
+          ]
+        },
+        {
+          "words": [
+            "Raise",
+            "your",
+            "hand",
+            "please"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choose-word",
+      "kind": "mcq",
+      "title": "Choose the word",
+      "instruction": "Look at the picture and choose the correct word.",
+      "icon": "✅",
+      "items": [
+        {
+          "prompt": "Close the ____, please.",
+          "emoji": "🪟",
+          "options": [
+            "window",
+            "door",
+            "board"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "Pass me a ____, please.",
+          "emoji": "📕",
+          "options": [
+            "pen",
+            "book",
+            "ruler"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "Empty the ____, please.",
+          "emoji": "🗑️",
+          "options": [
+            "bag",
+            "box",
+            "bin"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "Arrange the ____, please.",
+          "emoji": "🪑",
+          "options": [
+            "chairs",
+            "books",
+            "pens"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "Clean the ____, please.",
+          "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI0VFRjBGRiIvPjxyZWN0IHg9IjgiIHk9IjE4IiB3aWR0aD0iODQiIGhlaWdodD0iNTgiIHJ4PSI1IiBmaWxsPSIjQjU4MzVBIi8+PHJlY3QgeD0iMTMiIHk9IjIzIiB3aWR0aD0iNzQiIGhlaWdodD0iNDgiIHJ4PSIyIiBmaWxsPSIjMkU1RDRFIi8+PHRleHQgeD0iNTAiIHk9IjU1IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFCQzwvdGV4dD48cmVjdCB4PSIzMCIgeT0iNzYiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iIzhBNjI0MiIvPjwvc3ZnPg==",
+          "options": [
+            "window",
+            "board",
+            "desk"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "Take out your ____, please.",
+          "emoji": "📏",
+          "options": [
+            "ruler",
+            "eraser",
+            "pen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "Write with a ____, please.",
+          "emoji": "✏️",
+          "options": [
+            "pencil",
+            "book",
+            "chair"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "Give me the ____, please.",
+          "emoji": "✂️",
+          "options": [
+            "glue",
+            "scissors",
+            "tape"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "big-small-letter",
+      "kind": "mcq",
+      "title": "Big letter, small letter",
+      "instruction": "Tap the big (capital) letter that matches.",
+      "icon": "🔡",
+      "items": [
+        {
+          "prompt": "c",
+          "options": [
+            "C",
+            "G",
+            "O"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "e",
+          "options": [
+            "F",
+            "E",
+            "B"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "n",
+          "options": [
+            "M",
+            "N",
+            "H"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "q",
+          "options": [
+            "P",
+            "Q",
+            "O"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "u",
+          "options": [
+            "V",
+            "U",
+            "W"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "y",
+          "options": [
+            "Y",
+            "X",
+            "V"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "a",
+          "options": [
+            "A",
+            "D",
+            "O"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "g",
+          "options": [
+            "C",
+            "G",
+            "Q"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "r",
+          "options": [
+            "P",
+            "R",
+            "B"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "t",
+          "options": [
+            "I",
+            "T",
+            "F"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "count-and-choose",
+      "kind": "mcq",
+      "title": "Count and choose",
+      "instruction": "Count the objects and choose the number.",
+      "icon": "🔢",
+      "items": [
+        {
+          "prompt": "How many candles?",
+          "emoji": "🕯️🕯️🕯️🕯️",
+          "options": [
+            "three",
+            "four",
+            "five"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many candles?",
+          "emoji": "🕯️🕯️🕯️🕯️🕯️🕯️",
+          "options": [
+            "five",
+            "six",
+            "seven"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many candles?",
+          "emoji": "🕯️🕯️🕯️🕯️🕯️🕯️🕯️🕯️",
+          "options": [
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many apples?",
+          "emoji": "🍎🍎🍎",
+          "options": [
+            "two",
+            "three",
+            "four"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many stars?",
+          "emoji": "⭐⭐⭐⭐⭐",
+          "options": [
+            "four",
+            "five",
+            "six"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many balls?",
+          "emoji": "⚽⚽",
+          "options": [
+            "one",
+            "two",
+            "three"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many pencils?",
+          "emoji": "✏️✏️✏️✏️✏️✏️✏️",
+          "options": [
+            "six",
+            "seven",
+            "eight"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many fish?",
+          "emoji": "🐟🐟🐟🐟🐟🐟🐟🐟🐟",
+          "options": [
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "How many flowers?",
+          "emoji": "🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸",
+          "options": [
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "How many balloons?",
+          "emoji": "🎈",
+          "options": [
+            "one",
+            "two",
+            "three"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "duty-true-false",
+      "kind": "trueFalse",
+      "title": "True or False",
+      "instruction": "Read the duty chart. Is each sentence True or False?",
+      "icon": "🟢",
+      "items": [
+        {
+          "statement": "Three pupils will sweep the floor.",
+          "answer": false
+        },
+        {
+          "statement": "Ella will clean the board.",
+          "answer": true
+        },
+        {
+          "statement": "There are nine pupils on duty.",
+          "answer": false
+        },
+        {
+          "statement": "Two pupils will wipe the desks.",
+          "answer": false
+        },
+        {
+          "statement": "Jacob and Eric will arrange the desks and chairs.",
+          "answer": true
+        },
+        {
+          "statement": "Daniel will wipe the chairs.",
+          "answer": true
+        },
+        {
+          "statement": "Edward will empty the bin.",
+          "answer": true
+        },
+        {
+          "statement": "Camilla will clean the board.",
+          "answer": false
+        },
+        {
+          "statement": "Alex and Cara will sweep the floor.",
+          "answer": true
+        },
+        {
+          "statement": "Eight pupils are on duty.",
+          "answer": true
+        }
+      ],
+      "contextImg": "/img/reading/duty-chart.jpg"
+    },
+    {
+      "id": "read-and-answer",
+      "kind": "mcq",
+      "title": "Read and answer",
+      "instruction": "Read the dialogue, then choose the correct answer.",
+      "icon": "📖",
+      "context": "Ms. Ann is David's teacher. In the classroom she says: \"David, please arrange the desks and chairs, clean the board and empty the bin. Do not forget to close the windows before you leave.\" David says, \"Yes, teacher.\"",
+      "items": [
+        {
+          "prompt": "Who is Ms. Ann?",
+          "options": [
+            "Mother",
+            "Teacher",
+            "Classmate"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "Where are Ms. Ann and David?",
+          "options": [
+            "Classroom",
+            "Canteen",
+            "Kitchen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "prompt": "Ms. Ann tells David to arrange the ____.",
+          "options": [
+            "books and chairs",
+            "desks and chairs",
+            "desks and pencils"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "prompt": "What does David do after cleaning the board?",
+          "options": [
+            "Close the windows",
+            "Arrange the chairs",
+            "Empty the bin"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "prompt": "What does David do before he leaves?",
+          "options": [
+            "Empty the bin",
+            "Close the windows",
+            "Clean the board"
+          ],
+          "answerIndex": 1
+        }
+      ],
+      "contextImg": "/img/reading/read-answer.jpg"
+    },
+    {
+      "id": "finish-the-sentence",
+      "kind": "fill",
+      "title": "Finish the sentence",
+      "instruction": "Choose the word that finishes each sentence.",
+      "icon": "✏️",
+      "items": [
+        {
+          "before": "She draws a line with a ",
+          "after": ".",
+          "answer": "ruler",
+          "options": [
+            "ruler",
+            "chair",
+            "bag"
+          ]
+        },
+        {
+          "before": "He writes with a ",
+          "after": ".",
+          "answer": "pencil",
+          "options": [
+            "pencil",
+            "desk",
+            "ruler"
+          ]
+        },
+        {
+          "before": "I cut the paper with ",
+          "after": ".",
+          "answer": "scissors",
+          "options": [
+            "scissors",
+            "a pen",
+            "a book"
+          ]
+        }
+      ]
+    }
+  ]
+}

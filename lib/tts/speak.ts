@@ -8,6 +8,7 @@
 //  - synthesis can get stuck "paused" — nudge it with resume()
 
 import { announceAudio } from './audioSource';
+import { unlockChime } from './chime';
 
 const active = new Set<SpeechSynthesisUtterance>();
 let unlockInstalled = false;
@@ -85,6 +86,7 @@ export function installTTSUnlock(): void {
   const unlock = () => {
     window.removeEventListener('pointerdown', unlock);
     window.removeEventListener('keydown', unlock);
+    unlockChime();
     const s = synth();
     if (!s) return;
     s.getVoices();

@@ -3,6 +3,7 @@
 import { useCallback } from 'react';
 import { useSettings } from '@/components/providers/SettingsProvider';
 import { speakTTS } from './speak';
+import { chimeCorrect, chimeWrong } from './chime';
 
 // Spoken praise/encouragement on a correct/incorrect answer. Uses the browser
 // voice (reliable, no assets); phrases like "Well done!" aren't single dictionary
@@ -22,8 +23,14 @@ export function useFeedbackSound() {
     [settings.accent],
   );
 
-  const playCorrect = useCallback(() => say(pick(PRAISE)), [say]);
-  const playWrong = useCallback(() => say(pick(ENCOURAGE)), [say]);
+  const playCorrect = useCallback(() => {
+    chimeCorrect();
+    say(pick(PRAISE));
+  }, [say]);
+  const playWrong = useCallback(() => {
+    chimeWrong();
+    say(pick(ENCOURAGE));
+  }, [say]);
 
   return { playCorrect, playWrong };
 }
