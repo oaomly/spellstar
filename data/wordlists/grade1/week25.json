@@ -13,7 +13,9 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "noun"
+      "partOfSpeech": "noun",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/sock0001.mp3",
+      "pronMw": "ˈsäk"
     },
     {
       "id": "g1w25-hat",
@@ -25,7 +27,9 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "noun"
+      "partOfSpeech": "noun",
+      "pronMw": "ˈhat",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/h/hat00001.mp3"
     },
     {
       "id": "g1w25-kilogram",
@@ -37,7 +41,9 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "noun"
+      "partOfSpeech": "noun",
+      "pronMw": "ˈki-lə-ˌgram",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/k/kilogr01.mp3"
     },
     {
       "id": "g1w25-weighing-scale",
@@ -61,7 +67,12 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "verb"
+      "partOfSpeech": "noun",
+      "pronMw": "ˈhär-vəst",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/h/harves01.mp3",
+      "usage": [
+        "They passed miles of naked grapevines, stripped of their harvest …"
+      ]
     },
     {
       "id": "g1w25-sharpen",
@@ -73,7 +84,9 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "verb"
+      "partOfSpeech": "verb",
+      "pronMw": "ˈshär-pən",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/sharpe02.mp3"
     },
     {
       "id": "g1w25-quiet",
@@ -85,7 +98,12 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "adjective"
+      "partOfSpeech": "adjective",
+      "pronMw": "ˈkwī-ət",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/q/quiet001.mp3",
+      "usage": [
+        "Can we please have some quiet?"
+      ]
     },
     {
       "id": "g1w25-queen",
@@ -97,7 +115,12 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "noun"
+      "partOfSpeech": "noun",
+      "pronMw": "ˈkwēn",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/q/queen001.mp3",
+      "usage": [
+        "the queen of the blues"
+      ]
     },
     {
       "id": "g1w25-strong",
@@ -109,7 +132,14 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "adjective"
+      "partOfSpeech": "adjective",
+      "pronMw": "ˈstrȯŋ",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/strong01.mp3",
+      "usage": [
+        "She's young and strong.",
+        "a strong bridge",
+        "a strong opponent"
+      ]
     },
     {
       "id": "g1w25-blonde",
