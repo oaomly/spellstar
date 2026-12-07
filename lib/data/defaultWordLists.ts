@@ -20,6 +20,7 @@ import g1w13 from '@/data/wordlists/grade1/week13.json';
 import g1w14 from '@/data/wordlists/grade1/week14.json';
 import g1w15 from '@/data/wordlists/grade1/week15.json';
 import g1w16 from '@/data/wordlists/grade1/week16.json';
+import g1w25 from '@/data/wordlists/grade1/week25.json';
 import customW1 from '@/data/wordlists/custom/week1.json';
 
 export interface ManifestWeek {
@@ -56,6 +57,7 @@ const REGISTRY: Record<string, WordList> = {
   '1:14': g1w14 as WordList,
   '1:15': g1w15 as WordList,
   '1:16': g1w16 as WordList,
+  '1:25': g1w25 as WordList,
   'custom:1': customW1 as WordList,
 };
 

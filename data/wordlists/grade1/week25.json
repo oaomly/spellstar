@@ -1,0 +1,127 @@
+{
+  "grade": 1,
+  "week": 25,
+  "title": "Grade 1 · Week 25",
+  "words": [
+    {
+      "id": "g1w25-socks",
+      "word": "socks",
+      "def": "Soft coverings you wear on your feet inside your shoes.",
+      "sentence": "I put on warm socks when it is cold.",
+      "img": "",
+      "emoji": "🧦",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w25-hat",
+      "word": "hat",
+      "def": "Something you wear on your head.",
+      "sentence": "She wore a sun hat at the beach.",
+      "img": "",
+      "emoji": "👒",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w25-kilogram",
+      "word": "kilogram",
+      "def": "A unit we use to measure how heavy something is.",
+      "sentence": "The bag of rice weighs one kilogram.",
+      "img": "",
+      "emoji": "⚖️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w25-weighing-scale",
+      "word": "weighing scale",
+      "def": "A tool that shows how heavy something is.",
+      "sentence": "We put the apples on the weighing scale.",
+      "img": "",
+      "emoji": "⚖️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w25-harvest",
+      "word": "harvest",
+      "def": "To pick crops when they are ripe and ready.",
+      "sentence": "The farmers harvest the rice in the field.",
+      "img": "",
+      "emoji": "🌾",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "g1w25-sharpen",
+      "word": "sharpen",
+      "def": "To make something pointed or sharp.",
+      "sentence": "I sharpen my pencil before I write.",
+      "img": "",
+      "emoji": "✏️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "verb"
+    },
+    {
+      "id": "g1w25-quiet",
+      "word": "quiet",
+      "def": "Making little or no noise.",
+      "sentence": "Please be quiet in the library.",
+      "img": "",
+      "emoji": "🤫",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "g1w25-queen",
+      "word": "queen",
+      "def": "A woman who rules a country.",
+      "sentence": "The queen wore a golden crown.",
+      "img": "",
+      "emoji": "👑",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun"
+    },
+    {
+      "id": "g1w25-strong",
+      "word": "strong",
+      "def": "Having a lot of power or strength.",
+      "sentence": "The strong man lifted the heavy box.",
+      "img": "",
+      "emoji": "💪",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "adjective"
+    },
+    {
+      "id": "g1w25-blonde",
+      "word": "blonde",
+      "def": "Having light yellow hair.",
+      "sentence": "She has long blonde hair.",
+      "img": "",
+      "emoji": "👱‍♀️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "adjective"
+    }
+  ]
+}
