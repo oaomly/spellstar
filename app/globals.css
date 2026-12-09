@@ -605,3 +605,9 @@ a, label, [role='button'],
   max-width: 100%; width: 100%; max-width: 460px; height: auto;
   border-radius: var(--radius-sm); border: 1.5px solid var(--border);
 }
+/* Sound Unscramble: phonetic (IPA) goal + tiles */
+.sound-goal {
+  text-align: center; font-size: 30px; font-weight: 800; color: var(--primary);
+  letter-spacing: 1px; margin: 2px 0 10px; font-family: var(--font-nunito), 'Nunito', sans-serif;
+}
+.letter-tile.sound-tile, .answer-tile.sound-tile { min-width: 48px; padding-left: 10px; padding-right: 10px; }

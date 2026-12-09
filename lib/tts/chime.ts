@@ -1,54 +1,55 @@
 'use client';
 
-// Short WebAudio sound effects for correct / wrong answers. Unlike
-// speechSynthesis (which is flaky on iPad — often gated by the hardware mute
-// switch and slow to start in Safari), oscillator tones play reliably through
-// the media channel, so every game gets dependable audio feedback.
+// Short correct / wrong sound effects for answer feedback.
+//
+// These play through an HTMLAudioElement (the media channel) rather than the
+// Web Audio API. That matters on iOS/iPadOS: creating an AudioContext there
+// silences speechSynthesis (a long-standing WebKit conflict), which would break
+// every "Hear the sentence" / "Hear the word" TTS button. An <audio> element
+// has no such conflict and, like the recorded word audio, ignores the ringer
+// mute switch — so the chimes are reliably audible without harming TTS.
 
-let ctx: AudioContext | null = null;
+const SRC = {
+  correct: '/audio/fx/correct.wav',
+  wrong: '/audio/fx/wrong.wav',
+} as const;
 
-function audio(): AudioContext | null {
+const cache: Partial<Record<keyof typeof SRC, HTMLAudioElement>> = {};
+
+function el(kind: keyof typeof SRC): HTMLAudioElement | null {
   if (typeof window === 'undefined') return null;
-  const AC = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-  if (!AC) return null;
-  if (!ctx) ctx = new AC();
-  // AudioContext starts suspended until a user gesture; a tap answered the
-  // question, so resuming here is allowed.
-  if (ctx.state === 'suspended') void ctx.resume();
-  return ctx;
+  let a = cache[kind];
+  if (!a) {
+    a = new Audio(SRC[kind]);
+    a.preload = 'auto';
+    cache[kind] = a;
+  }
+  return a;
 }
 
-/** Play a sequence of notes: [frequency Hz, start offset s, duration s]. */
-function play(notes: [number, number, number][], type: OscillatorType, peak: number): void {
-  const ac = audio();
-  if (!ac) return;
-  const now = ac.currentTime;
-  for (const [freq, at, dur] of notes) {
-    const osc = ac.createOscillator();
-    const gain = ac.createGain();
-    osc.type = type;
-    osc.frequency.value = freq;
-    // Quick fade in/out so the note doesn't click.
-    gain.gain.setValueAtTime(0, now + at);
-    gain.gain.linearRampToValueAtTime(peak, now + at + 0.012);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + at + dur);
-    osc.connect(gain).connect(ac.destination);
-    osc.start(now + at);
-    osc.stop(now + at + dur + 0.02);
+function play(kind: keyof typeof SRC): void {
+  const a = el(kind);
+  if (!a) return;
+  try {
+    a.currentTime = 0;
+    void a.play().catch(() => {});
+  } catch {
+    /* ignore */
   }
 }
 
 /** Cheerful two-note rising ding. */
 export function chimeCorrect(): void {
-  play([[660, 0, 0.14], [990, 0.11, 0.2]], 'sine', 0.18);
+  play('correct');
 }
 
 /** Gentle low "try again" buzz. */
 export function chimeWrong(): void {
-  play([[311, 0, 0.16], [233, 0.14, 0.24]], 'triangle', 0.16);
+  play('wrong');
 }
 
-/** Warm up / resume the AudioContext on a user gesture (call from the unlock). */
+/** Warm up the audio elements on a user gesture so the first play is instant. */
 export function unlockChime(): void {
-  audio();
+  el('correct');
+  el('wrong');
 }

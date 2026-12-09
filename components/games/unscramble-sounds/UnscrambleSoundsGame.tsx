@@ -1,36 +1,47 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { GameResult } from '@/lib/data/types';
+import type { GameResult, PhonicsChunk } from '@/lib/data/types';
 import { useWordList } from '@/components/providers/WordListProvider';
 import { buildQuestionSet, shuffle } from '@/lib/gameEngine/helpers';
 import { splitChunks } from '@/lib/phonics/splitChunks';
+import { chunkPhonemes, wordIpa } from '@/lib/phonics/chunkPhonemes';
 import { GameShell } from '../shared/GameShell';
 import { ResultsScreen } from '../shared/ResultsScreen';
 import { Feedback } from '@/components/common/Feedback';
 import { usePhonicsAudio } from '@/lib/tts/usePhonicsAudio';
 import { useFeedbackSound } from '@/lib/tts/useFeedbackSound';
 
-// Like Unscramble, but the tiles are the word's phonics "sound chunks" (sh · o · p)
-// instead of single letters. Kids rebuild the word sound by sound; placing a
-// chunk plays that sound so they hear what they are building.
+// Like Unscramble, but the tiles show the word's SOUNDS as phonetic symbols
+// (IPA, e.g. /ʃ/ /ɑr/ /p/) instead of letters. Kids rebuild the word sound by
+// sound; placing a chunk plays that sound and the goal pronunciation is shown.
+// Each tile still carries its spelling chunk underneath, so ordering/checking is
+// unchanged — only the label is phonetic. Words with no dictionary pronunciation
+// fall back to letter labels.
 
 interface Tile {
   id: number;
-  ch: string;
+  ch: string; // the spelling chunk (used for ordering/checking)
+  label: string; // what the kid sees: IPA sound, or the letters as fallback
+  chunk: PhonicsChunk; // for audio
+  ipa: string | null; // aligned IPA for audio
   used: boolean;
 }
 
 interface DragState {
   id: number;
-  ch: string;
+  label: string;
   x: number;
   y: number;
 }
 
+function stripMiddots(s: string): string {
+  return s.replace(/·/g, '');
+}
+
 export function UnscrambleSoundsGame() {
   const { words } = useWordList();
-  const { playWord, playSound } = usePhonicsAudio();
+  const { playWord, playChunkSound } = usePhonicsAudio();
   const { playCorrect, playWrong } = useFeedbackSound();
   const [seed, setSeed] = useState(0);
   const questions = useMemo(() => buildQuestionSet(words), [words, seed]);
@@ -46,20 +57,31 @@ export function UnscrambleSoundsGame() {
   const [drag, setDrag] = useState<DragState | null>(null);
 
   const current = questions[q];
-  // The word's sound chunks (lowercased). Falls back to single letters if the
-  // splitter can't find chunks (very short / irregular words still get ≥1).
-  const chunks = useMemo(() => {
-    if (!current) return [] as string[];
-    const cs = splitChunks(current.word).chunks.map((c) => c.text);
-    return cs.length ? cs : current.word.toLowerCase().split('');
+
+  // Sound chunks + their aligned IPA + the goal pronunciation.
+  const sounds = useMemo(() => {
+    if (!current) return { chunks: [] as PhonicsChunk[], ipas: null as (string | null)[] | null, goal: '' };
+    // Drop any whitespace-only chunk (e.g. the space in a two-word phrase) so it
+    // doesn't render as an empty tile.
+    const chunks = splitChunks(current.word).chunks.filter((c) => c.text.trim() !== '');
+    const tempWord = { ...current, chunks };
+    const ipas = chunkPhonemes(tempWord);
+    const goal = wordIpa(tempWord) ?? '';
+    return { chunks, ipas, goal };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current?.id]);
-  const target = chunks.join('');
+
+  const target = sounds.chunks.map((c) => c.text).join('');
 
   useEffect(() => {
     if (!current) return;
-    let tiles = shuffle(chunks).map((ch, i) => ({ id: i, ch, used: false }));
-    if (chunks.length > 1 && tiles.map((t) => t.ch).join('') === target) {
+    const built: Tile[] = sounds.chunks.map((c, i) => {
+      const ipa = sounds.ipas ? sounds.ipas[i] : null;
+      const label = ipa && ipa.length ? stripMiddots(ipa) : c.text;
+      return { id: i, ch: c.text, label, chunk: c, ipa, used: false };
+    });
+    let tiles = shuffle(built);
+    if (built.length > 1 && tiles.map((t) => t.ch).join('') === target) {
       tiles = shuffle(tiles);
     }
     setSource(tiles);
@@ -89,7 +111,7 @@ export function UnscrambleSoundsGame() {
     if (!tile || tile.used) return;
     setSource((s) => s.map((x) => (x.id === id ? { ...x, used: true } : x)));
     setAnswer((a) => [...a, tile]);
-    playSound(tile.ch);
+    playChunkSound(tile.chunk, tile.ipa);
   };
 
   const unplace = (tile: Tile) => {
@@ -103,7 +125,7 @@ export function UnscrambleSoundsGame() {
     if (tile.used) return;
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
     dragInfo.current = { id: tile.id, startX: e.clientX, startY: e.clientY, moved: false };
-    setDrag({ id: tile.id, ch: tile.ch, x: e.clientX, y: e.clientY });
+    setDrag({ id: tile.id, label: tile.label, x: e.clientX, y: e.clientY });
   };
   const onPointerMove = (e: React.PointerEvent) => {
     const info = dragInfo.current;
@@ -141,7 +163,12 @@ export function UnscrambleSoundsGame() {
 
   return (
     <GameShell title="Sound Unscramble" icon="🔊" score={score} progress={q / questions.length}>
-      <p className="mc-prompt">Drag the sound chunks into the box in the right order</p>
+      <p className="mc-prompt">Put the sounds in order to build the word</p>
+      {sounds.goal && (
+        <div className="sound-goal" aria-label="Pronunciation">
+          /{sounds.goal}/
+        </div>
+      )}
       <button
         className="btn btn-secondary btn-sm"
         style={{ display: 'block', margin: '0 auto 8px' }}
@@ -153,8 +180,8 @@ export function UnscrambleSoundsGame() {
       <div ref={dropRef} className="answer-tiles" aria-label="Answer box">
         {answer.length === 0 && <span style={{ color: 'var(--text2)', fontSize: 14 }}>drop sounds here</span>}
         {answer.map((t) => (
-          <button key={t.id} className="answer-tile" onClick={() => unplace(t)}>
-            {t.ch}
+          <button key={t.id} className="answer-tile sound-tile" onClick={() => unplace(t)}>
+            {t.label}
           </button>
         ))}
       </div>
@@ -163,26 +190,26 @@ export function UnscrambleSoundsGame() {
         {source.map((t) => (
           <button
             key={t.id}
-            className={`letter-tile${t.used ? ' used' : ''}${drag?.id === t.id ? ' dragging' : ''}`}
+            className={`letter-tile sound-tile${t.used ? ' used' : ''}${drag?.id === t.id ? ' dragging' : ''}`}
             style={{ touchAction: 'none' }}
             onPointerDown={(e) => onPointerDown(e, t)}
             onPointerMove={onPointerMove}
             onPointerUp={onPointerUp}
           >
-            {t.ch}
+            {t.label}
           </button>
         ))}
       </div>
 
       <div style={{ textAlign: 'center', marginTop: 16 }}>
-        <button className="btn btn-primary" disabled={answer.length !== chunks.length} onClick={check}>
+        <button className="btn btn-primary" disabled={answer.length !== sounds.chunks.length} onClick={check}>
           Check ✓
         </button>
       </div>
 
       {drag && (
-        <div className="letter-tile drag-ghost" style={{ left: drag.x, top: drag.y }} aria-hidden="true">
-          {drag.ch}
+        <div className="letter-tile sound-tile drag-ghost" style={{ left: drag.x, top: drag.y }} aria-hidden="true">
+          {drag.label}
         </div>
       )}
 

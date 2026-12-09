@@ -8,7 +8,7 @@ import { buildQuestionSet } from '@/lib/gameEngine/helpers';
 import { recognizeHandwriting } from '@/lib/ocr/recognize';
 import { GameShell } from '../shared/GameShell';
 import { ResultsScreen } from '../shared/ResultsScreen';
-import { useSpeech } from '@/lib/tts/useSpeech';
+import { usePhonicsAudio } from '@/lib/tts/usePhonicsAudio';
 import { useFeedbackSound } from '@/lib/tts/useFeedbackSound';
 
 type Phase = 'draw' | 'checking' | 'revealed';
@@ -16,7 +16,7 @@ type Phase = 'draw' | 'checking' | 'revealed';
 export function ListenWriteGame() {
   const { words, isCustomized } = useWordList();
   const { settings } = useSettings();
-  const { speak } = useSpeech();
+  const { playWord } = usePhonicsAudio();
   const { playCorrect, playWrong } = useFeedbackSound();
   const [seed, setSeed] = useState(0);
   const questions = useMemo(() => buildQuestionSet(words), [words, seed]);
@@ -43,7 +43,7 @@ export function ListenWriteGame() {
     setNote('');
     setErasing(false);
     clearCanvas();
-    if (current) speak(current.word);
+    if (current) playWord(current.word, current.audioUrl);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, current?.id]);
 
@@ -129,7 +129,7 @@ export function ListenWriteGame() {
     setOcrText(null);
     setNote('');
     clearCanvas();
-    speak(current.word);
+    playWord(current.word, current.audioUrl);
   };
 
   const check = async () => {
@@ -152,7 +152,7 @@ export function ListenWriteGame() {
       setPhase('revealed');
       setNote('');
       if (correct) {
-        speak(current.word);
+        playWord(current.word, current.audioUrl);
         record(true);
       }
       // if wrong, stay revealed and let them see the answer + self-report
@@ -172,7 +172,7 @@ export function ListenWriteGame() {
   return (
     <GameShell title="Listen & Write" icon="🎧" score={score} progress={q / questions.length}>
       <div className="listen-write-area">
-        <button className="listen-word-btn" onClick={() => speak(current.word)} aria-label="Hear the word">
+        <button className="listen-word-btn" onClick={() => playWord(current.word, current.audioUrl)} aria-label="Hear the word">
           <svg viewBox="0 0 24 24">
             <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" />
           </svg>
