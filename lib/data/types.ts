@@ -22,6 +22,9 @@ export interface Word {
   word: string;
   def: string;
   sentence: string;
+  /** Optional bank of fill-in-the-blank sentences (each contains the word). The
+   *  Fill the Blank game picks one at random per play; falls back to `sentence`. */
+  fillSentences?: string[];
   /** Image url or base64 data URI (used in the lesson + manage thumbnails). Optional; emoji is the fallback. */
   img?: string;
   /** Optional separate image shown in image-based games (Picture Match, Memory Match). Falls back to `img`. */
@@ -103,11 +106,11 @@ export const DEFAULT_SETTINGS: Settings = {
 export type GameId =
   | 'picture-match'
   | 'unscramble'
+  | 'unscramble-sounds'
   | 'word-match'
   | 'fill-blank'
   | 'listen-write'
   | 'hangman'
-  | 'speed-spell'
   | 'memory-match'
   | 'finger-match';
 

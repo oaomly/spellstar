@@ -7,22 +7,22 @@ import { useWordList } from '@/components/providers/WordListProvider';
 
 import { PictureMatchGame } from './picture-match/PictureMatchGame';
 import { UnscrambleGame } from './unscramble/UnscrambleGame';
+import { UnscrambleSoundsGame } from './unscramble-sounds/UnscrambleSoundsGame';
 import { WordMatchGame } from './word-match/WordMatchGame';
 import { FillBlankGame } from './fill-blank/FillBlankGame';
 import { ListenWriteGame } from './listen-write/ListenWriteGame';
 import { HangmanGame } from './hangman/HangmanGame';
-import { SpeedSpellGame } from './speed-spell/SpeedSpellGame';
 import { MemoryMatchGame } from './memory-match/MemoryMatchGame';
 import { FingerMatchGame } from './finger-match/FingerMatchGame';
 
 const MAP: Record<GameId, React.ComponentType> = {
   'picture-match': PictureMatchGame,
   unscramble: UnscrambleGame,
+  'unscramble-sounds': UnscrambleSoundsGame,
   'word-match': WordMatchGame,
   'fill-blank': FillBlankGame,
   'listen-write': ListenWriteGame,
   hangman: HangmanGame,
-  'speed-spell': SpeedSpellGame,
   'memory-match': MemoryMatchGame,
   'finger-match': FingerMatchGame,
 };

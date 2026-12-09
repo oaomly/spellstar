@@ -15,7 +15,14 @@
       "chunks": [],
       "partOfSpeech": "noun",
       "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/sock0001.mp3",
-      "pronMw": "ˈsäk"
+      "pronMw": "ˈsäk",
+      "fillSentences": [
+        "I wear warm socks on my feet.",
+        "My socks have red and blue stripes.",
+        "He put his socks on before his shoes.",
+        "She lost one of her socks.",
+        "These socks keep my toes warm."
+      ]
     },
     {
       "id": "g1w25-hat",
@@ -29,7 +36,14 @@
       "chunks": [],
       "partOfSpeech": "noun",
       "pronMw": "ˈhat",
-      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/h/hat00001.mp3"
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/h/hat00001.mp3",
+      "fillSentences": [
+        "She wore a sun hat at the beach.",
+        "He put on his hat before going out.",
+        "My hat fell off in the wind.",
+        "The clown has a funny hat.",
+        "I keep my hat on the hook."
+      ]
     },
     {
       "id": "g1w25-kilogram",
@@ -43,7 +57,14 @@
       "chunks": [],
       "partOfSpeech": "noun",
       "pronMw": "ˈki-lə-ˌgram",
-      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/k/kilogr01.mp3"
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/k/kilogr01.mp3",
+      "fillSentences": [
+        "The bag of rice weighs one kilogram.",
+        "This melon is almost a kilogram.",
+        "A kilogram is heavier than a gram.",
+        "We bought a kilogram of apples.",
+        "The puppy gained one kilogram."
+      ]
     },
     {
       "id": "g1w25-weighing-scale",
@@ -55,7 +76,14 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "noun"
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "We put the apples on the weighing scale.",
+        "The weighing scale shows how heavy it is.",
+        "She stepped on the weighing scale.",
+        "The weighing scale is in the kitchen.",
+        "Put the fruit on the weighing scale, please."
+      ]
     },
     {
       "id": "g1w25-harvest",
@@ -72,6 +100,13 @@
       "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/h/harves01.mp3",
       "usage": [
         "They passed miles of naked grapevines, stripped of their harvest …"
+      ],
+      "fillSentences": [
+        "The farmers harvest the rice in the field.",
+        "We harvest apples in the fall.",
+        "They harvest the corn before winter.",
+        "It is time to harvest the vegetables.",
+        "The farmer will harvest the wheat soon."
       ]
     },
     {
@@ -86,7 +121,14 @@
       "chunks": [],
       "partOfSpeech": "verb",
       "pronMw": "ˈshär-pən",
-      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/sharpe02.mp3"
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/sharpe02.mp3",
+      "fillSentences": [
+        "I sharpen my pencil before I write.",
+        "Please sharpen the crayon for me.",
+        "He will sharpen the knife carefully.",
+        "She likes to sharpen her pencils.",
+        "Can you sharpen this pencil for me?"
+      ]
     },
     {
       "id": "g1w25-quiet",
@@ -103,6 +145,13 @@
       "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/q/quiet001.mp3",
       "usage": [
         "Can we please have some quiet?"
+      ],
+      "fillSentences": [
+        "Please be quiet in the library.",
+        "The baby is quiet when she sleeps.",
+        "We stayed quiet during the show.",
+        "The classroom was very quiet.",
+        "Keep quiet so we can hear."
       ]
     },
     {
@@ -120,6 +169,13 @@
       "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/q/queen001.mp3",
       "usage": [
         "the queen of the blues"
+      ],
+      "fillSentences": [
+        "The queen wore a golden crown.",
+        "The queen lives in a big castle.",
+        "People waved at the queen.",
+        "The queen rules the whole country.",
+        "A queen sat on the throne."
       ]
     },
     {
@@ -139,6 +195,13 @@
         "She's young and strong.",
         "a strong bridge",
         "a strong opponent"
+      ],
+      "fillSentences": [
+        "The strong man lifted the heavy box.",
+        "An elephant is very strong.",
+        "She has strong arms.",
+        "The strong wind blew the leaves away.",
+        "He is strong enough to carry it."
       ]
     },
     {
@@ -151,7 +214,14 @@
       "tricky": false,
       "chunksSource": "auto",
       "chunks": [],
-      "partOfSpeech": "adjective"
+      "partOfSpeech": "adjective",
+      "fillSentences": [
+        "She has long blonde hair.",
+        "The blonde girl is my friend.",
+        "He has short blonde hair.",
+        "Her blonde curls shine in the sun.",
+        "The doll has blonde hair."
+      ]
     }
   ]
 }

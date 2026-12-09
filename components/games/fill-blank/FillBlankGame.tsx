@@ -14,12 +14,12 @@ function escapeRe(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-// Split the word's own sentence (from JSON) around the target word so it can be
-// blanked out. Tolerates a common suffix in the sentence (plural/tense) so e.g.
-// "We planted seeds" still blanks for the word "plant". Falls back to the plain
-// sentence with a trailing blank if the word truly isn't present.
-function blankSentence(w: Word): [string, string] {
-  const s = (w.sentence || '').trim();
+// Split a sentence around the target word so it can be blanked out. Tolerates a
+// common suffix (plural/tense) so e.g. "We planted seeds" still blanks for the
+// word "plant". Falls back to the plain sentence with a trailing blank if the
+// word truly isn't present.
+function blankSentence(w: Word, sentence: string): [string, string] {
+  const s = (sentence || '').trim();
   if (!s) return ['Which word fits here? ', ''];
   const re = new RegExp(`\\b${escapeRe(w.word)}(?:s|es|ies|ing|ed|d)?\\b`, 'i');
   const m = re.exec(s);
@@ -27,14 +27,32 @@ function blankSentence(w: Word): [string, string] {
   return [s.replace(/[.!?]\s*$/, ''), ' ____.'];
 }
 
+// The pool of fill-blank sentences for a word: its 5-sentence bank if present,
+// otherwise its single `sentence`.
+function sentenceBank(w: Word): string[] {
+  if (w.fillSentences && w.fillSentences.length) return w.fillSentences;
+  return w.sentence ? [w.sentence] : [];
+}
+
 export function FillBlankGame() {
   const { words } = useWordList();
   const [seed, setSeed] = useState(0);
   const pool = useMemo(() => {
-    const withSentence = words.filter((w) => w.sentence);
+    const withSentence = words.filter((w) => sentenceBank(w).length > 0);
     return withSentence.length >= 2 ? withSentence : words;
   }, [words]);
   const questions = useMemo(() => buildQuestionSet(pool), [pool, seed]);
+  // One random sentence chosen per word, re-rolled whenever the game (re)starts,
+  // so each play asks a different question for each word.
+  const chosen = useMemo(() => {
+    const m = new Map<string, string>();
+    for (const w of pool) {
+      const bank = sentenceBank(w);
+      m.set(w.id, bank.length ? bank[Math.floor(Math.random() * bank.length)] : '');
+    }
+    return m;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pool, seed]);
   const [q, setQ] = useState(0);
   const [score, setScore] = useState(0);
   const [results, setResults] = useState<GameResult[]>([]);
@@ -55,7 +73,7 @@ export function FillBlankGame() {
   const readQuestion = (word?: Word) => {
     const w = word ?? current;
     if (!w) return;
-    const [b, a] = blankSentence(w);
+    const [b, a] = blankSentence(w, chosen.get(w.id) ?? w.sentence);
     speak(`${b} blank ${a}`);
   };
 
@@ -82,7 +100,7 @@ export function FillBlankGame() {
     );
   }
 
-  const [before, after] = blankSentence(current);
+  const [before, after] = blankSentence(current, chosen.get(current.id) ?? current.sentence);
 
   const choose = (w: Word) => {
     if (locked) return;
