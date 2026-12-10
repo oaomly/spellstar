@@ -5,7 +5,7 @@ import type { GameResult, PhonicsChunk } from '@/lib/data/types';
 import { useWordList } from '@/components/providers/WordListProvider';
 import { buildQuestionSet, shuffle } from '@/lib/gameEngine/helpers';
 import { splitChunks } from '@/lib/phonics/splitChunks';
-import { chunkPhonemes, wordIpa } from '@/lib/phonics/chunkPhonemes';
+import { chunkPhonemes } from '@/lib/phonics/chunkPhonemes';
 import { GameShell } from '../shared/GameShell';
 import { ResultsScreen } from '../shared/ResultsScreen';
 import { Feedback } from '@/components/common/Feedback';
@@ -14,7 +14,7 @@ import { useFeedbackSound } from '@/lib/tts/useFeedbackSound';
 
 // Like Unscramble, but the tiles show the word's SOUNDS as phonetic symbols
 // (IPA, e.g. /ʃ/ /ɑr/ /p/) instead of letters. Kids rebuild the word sound by
-// sound; placing a chunk plays that sound and the goal pronunciation is shown.
+// sound.
 // Each tile still carries its spelling chunk underneath, so ordering/checking is
 // unchanged — only the label is phonetic. Words with no dictionary pronunciation
 // fall back to letter labels.
@@ -23,8 +23,6 @@ interface Tile {
   id: number;
   ch: string; // the spelling chunk (used for ordering/checking)
   label: string; // what the kid sees: IPA sound, or the letters as fallback
-  chunk: PhonicsChunk; // for audio
-  ipa: string | null; // aligned IPA for audio
   used: boolean;
 }
 
@@ -41,7 +39,7 @@ function stripMiddots(s: string): string {
 
 export function UnscrambleSoundsGame() {
   const { words } = useWordList();
-  const { playWord, playChunkSound } = usePhonicsAudio();
+  const { playWord } = usePhonicsAudio();
   const { playCorrect, playWrong } = useFeedbackSound();
   const [seed, setSeed] = useState(0);
   const questions = useMemo(() => buildQuestionSet(words), [words, seed]);
@@ -58,16 +56,15 @@ export function UnscrambleSoundsGame() {
 
   const current = questions[q];
 
-  // Sound chunks + their aligned IPA + the goal pronunciation.
+  // Sound chunks + their aligned IPA.
   const sounds = useMemo(() => {
-    if (!current) return { chunks: [] as PhonicsChunk[], ipas: null as (string | null)[] | null, goal: '' };
+    if (!current) return { chunks: [] as PhonicsChunk[], ipas: null as (string | null)[] | null };
     // Drop any whitespace-only chunk (e.g. the space in a two-word phrase) so it
     // doesn't render as an empty tile.
     const chunks = splitChunks(current.word).chunks.filter((c) => c.text.trim() !== '');
     const tempWord = { ...current, chunks };
     const ipas = chunkPhonemes(tempWord);
-    const goal = wordIpa(tempWord) ?? '';
-    return { chunks, ipas, goal };
+    return { chunks, ipas };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current?.id]);
 
@@ -78,7 +75,7 @@ export function UnscrambleSoundsGame() {
     const built: Tile[] = sounds.chunks.map((c, i) => {
       const ipa = sounds.ipas ? sounds.ipas[i] : null;
       const label = ipa && ipa.length ? stripMiddots(ipa) : c.text;
-      return { id: i, ch: c.text, label, chunk: c, ipa, used: false };
+      return { id: i, ch: c.text, label, used: false };
     });
     let tiles = shuffle(built);
     if (built.length > 1 && tiles.map((t) => t.ch).join('') === target) {
@@ -111,7 +108,6 @@ export function UnscrambleSoundsGame() {
     if (!tile || tile.used) return;
     setSource((s) => s.map((x) => (x.id === id ? { ...x, used: true } : x)));
     setAnswer((a) => [...a, tile]);
-    playChunkSound(tile.chunk, tile.ipa);
   };
 
   const unplace = (tile: Tile) => {
@@ -164,11 +160,6 @@ export function UnscrambleSoundsGame() {
   return (
     <GameShell title="Sound Unscramble" icon="🔊" score={score} progress={q / questions.length}>
       <p className="mc-prompt">Put the sounds in order to build the word</p>
-      {sounds.goal && (
-        <div className="sound-goal" aria-label="Pronunciation">
-          /{sounds.goal}/
-        </div>
-      )}
       <button
         className="btn btn-secondary btn-sm"
         style={{ display: 'block', margin: '0 auto 8px' }}
