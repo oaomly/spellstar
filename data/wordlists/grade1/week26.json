@@ -1,0 +1,228 @@
+{
+  "grade": 1,
+  "week": 26,
+  "title": "Grade 1 · Week 26",
+  "words": [
+    {
+      "id": "g1w26-shoes",
+      "word": "shoes",
+      "def": "Coverings you wear on your feet to protect them.",
+      "sentence": "I put on my shoes before I go outside.",
+      "img": "/img/shoes.jpg",
+      "gameImg": "/img/shoes_games.jpg",
+      "emoji": "👟",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "I put on my shoes before I go outside.",
+        "These new shoes are red and white.",
+        "Please take off your shoes at the door.",
+        "My shoes are too small for my feet.",
+        "He ties the laces on his shoes."
+      ],
+      "pronMw": "ˈshüz"
+    },
+    {
+      "id": "g1w26-shorts",
+      "word": "shorts",
+      "def": "Short trousers that end above the knees.",
+      "sentence": "I wear shorts when it is hot.",
+      "img": "/img/shorts.jpg",
+      "gameImg": "/img/shorts_games.jpg",
+      "emoji": "🩳",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "I wear shorts when it is hot.",
+        "His blue shorts have two pockets.",
+        "She put on her shorts to play football.",
+        "These shorts are too big for me.",
+        "We wear shorts and T-shirts at the beach."
+      ],
+      "pronMw": "ˈshȯrts"
+    },
+    {
+      "id": "g1w26-scoop",
+      "word": "scoop",
+      "def": "A deep spoon used to pick up food such as rice or ice cream.",
+      "sentence": "Mum used a scoop to serve the ice cream.",
+      "img": "/img/scoop.jpg",
+      "gameImg": "/img/scoop_games.jpg",
+      "emoji": "🥄",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "Mum used a scoop to serve the ice cream.",
+        "Can I have one more scoop of rice?",
+        "Use the scoop to fill the cup with flour.",
+        "He ate a big scoop of chocolate ice cream.",
+        "The dog food comes with a small scoop."
+      ],
+      "pronMw": "ˈsküp",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/s/scoop001.mp3",
+      "usage": [
+        "I ate a scoop of ice cream.",
+        "an ice cream scoop"
+      ]
+    },
+    {
+      "id": "g1w26-hectogram",
+      "word": "hectogram",
+      "def": "A unit of weight equal to 100 grams.",
+      "sentence": "This bag of beans weighs one hectogram.",
+      "img": "/img/hectogram.jpg",
+      "gameImg": "/img/hectogram_games.jpg",
+      "emoji": "⚖️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "This bag of beans weighs one hectogram.",
+        "A hectogram is the same as one hundred grams.",
+        "Ten hectograms make one kilogram.",
+        "The apple weighs about one hectogram.",
+        "We need two hectograms of sugar for the cake."
+      ],
+      "pronMw": "ˈhek-tə-ˌgram"
+    },
+    {
+      "id": "g1w26-product",
+      "word": "product",
+      "def": "Something that is made or grown to be sold.",
+      "sentence": "This shop sells a new product.",
+      "img": "/img/product.jpg",
+      "gameImg": "/img/product_games.jpg",
+      "emoji": "🛒",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "This shop sells a new product.",
+        "Milk is a farm product.",
+        "Read the label on the product before you buy it.",
+        "Bread is a product made from wheat.",
+        "The factory makes one product every minute."
+      ],
+      "pronMw": "ˈprä-dəkt",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/p/produc06.mp3"
+    },
+    {
+      "id": "g1w26-wrist",
+      "word": "wrist",
+      "def": "The part of your arm that joins your hand.",
+      "sentence": "She wears a watch on her wrist.",
+      "img": "/img/wrist.jpg",
+      "gameImg": "/img/wrist_games.jpg",
+      "emoji": "⌚",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "She wears a watch on her wrist.",
+        "He hurt his wrist when he fell.",
+        "Turn your wrist to wave goodbye.",
+        "The bracelet fits around my wrist.",
+        "The doctor checked the bones in her wrist."
+      ],
+      "pronMw": "ˈrist",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/w/wrist001.mp3"
+    },
+    {
+      "id": "g1w26-potato",
+      "word": "potato",
+      "def": "A vegetable that grows under the ground.",
+      "sentence": "We had a baked potato for dinner.",
+      "img": "/img/potato.jpg",
+      "gameImg": "/img/potato_games.jpg",
+      "emoji": "🥔",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "We had a baked potato for dinner.",
+        "Dad peeled a potato for the soup.",
+        "A potato grows under the ground.",
+        "Mashed potato is soft and yummy.",
+        "She cut the potato into small pieces."
+      ],
+      "pronMw": "pə-ˈtā-tō",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/p/potato02.mp3"
+    },
+    {
+      "id": "g1w26-quilt",
+      "word": "quilt",
+      "def": "A warm blanket made of patches of cloth sewn together.",
+      "sentence": "Grandma made a colourful quilt.",
+      "img": "/img/quilt.jpg",
+      "gameImg": "/img/quilt_games.jpg",
+      "emoji": "🛏️",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "Grandma made a colourful quilt.",
+        "I sleep under a warm quilt.",
+        "The quilt has many square patches.",
+        "Mum put a new quilt on my bed.",
+        "We sat on a quilt for our picnic."
+      ],
+      "pronMw": "ˈkwilt",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/q/quilt001.mp3"
+    },
+    {
+      "id": "g1w26-metal",
+      "word": "metal",
+      "def": "A hard, shiny material such as iron, gold or steel.",
+      "sentence": "The spoon is made of metal.",
+      "img": "/img/metal.jpg",
+      "gameImg": "/img/metal_games.jpg",
+      "emoji": "🔩",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "noun",
+      "fillSentences": [
+        "The spoon is made of metal.",
+        "A car is made mostly of metal.",
+        "The metal gate is cold to touch.",
+        "Gold is a shiny metal.",
+        "Magnets stick to some kinds of metal."
+      ],
+      "pronMw": "ˈme-tᵊl",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/m/metal001.mp3"
+    },
+    {
+      "id": "g1w26-polite",
+      "word": "polite",
+      "def": "Kind, and showing good manners to other people.",
+      "sentence": "It is polite to say please and thank you.",
+      "img": "/img/polite.jpg",
+      "gameImg": "/img/polite_games.jpg",
+      "emoji": "🙏",
+      "tricky": false,
+      "chunksSource": "auto",
+      "chunks": [],
+      "partOfSpeech": "adjective",
+      "fillSentences": [
+        "It is polite to say please and thank you.",
+        "The polite boy held the door open.",
+        "Be polite and wait for your turn.",
+        "She gave a polite answer to the teacher.",
+        "It is polite to help older people."
+      ],
+      "pronMw": "pə-ˈlīt",
+      "audioUrl": "https://media.merriam-webster.com/audio/prons/en/us/mp3/p/polite01.mp3"
+    }
+  ]
+}

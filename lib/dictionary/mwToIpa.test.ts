@@ -7,6 +7,11 @@ describe('mwToIpaTokens', () => {
     expect(mwToIpaTokens('ˈstär')).toEqual(['s', 't', 'ɑ', 'r']);
   });
 
+  it('turns the superscript (syllabic) schwa into a plain schwa', () => {
+    // metal: ˈme-tᵊl  ->  m ɛ t ə l
+    expect(mwToIpaTokens('ˈme-tᵊl')).toEqual(['m', 'ɛ', 't', 'ə', 'l']);
+  });
+
   it('handles combining dot-above vowels and syllable hyphens', () => {
     // cookie: ˈku̇-kē  ->  k ʊ k i
     expect(mwToIpaTokens('ˈku̇-kē')).toEqual(['k', 'ʊ', 'k', 'i']);

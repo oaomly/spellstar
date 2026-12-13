@@ -1,11 +1,10 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { GameResult, PhonicsChunk } from '@/lib/data/types';
+import type { GameResult } from '@/lib/data/types';
 import { useWordList } from '@/components/providers/WordListProvider';
 import { buildQuestionSet, shuffle } from '@/lib/gameEngine/helpers';
-import { splitChunks } from '@/lib/phonics/splitChunks';
-import { chunkPhonemes } from '@/lib/phonics/chunkPhonemes';
+import { soundTiles, soundsInOrder, type SoundTile } from '@/lib/phonics/soundTiles';
 import { GameShell } from '../shared/GameShell';
 import { ResultsScreen } from '../shared/ResultsScreen';
 import { Feedback } from '@/components/common/Feedback';
@@ -14,15 +13,13 @@ import { useFeedbackSound } from '@/lib/tts/useFeedbackSound';
 
 // Like Unscramble, but the tiles show the word's SOUNDS as phonetic symbols
 // (IPA, e.g. /ʃ/ /ɑr/ /p/) instead of letters. Kids rebuild the word sound by
-// sound.
-// Each tile still carries its spelling chunk underneath, so ordering/checking is
-// unchanged — only the label is phonetic. Words with no dictionary pronunciation
-// fall back to letter labels.
+// sound. Tiles come from lib/phonics/soundTiles (silent letters folded into a
+// neighbour); an answer is right when the sounds are in order, so two tiles
+// that look the same are interchangeable. Words with no dictionary
+// pronunciation fall back to letter labels.
 
-interface Tile {
+interface Tile extends SoundTile {
   id: number;
-  ch: string; // the spelling chunk (used for ordering/checking)
-  label: string; // what the kid sees: IPA sound, or the letters as fallback
   used: boolean;
 }
 
@@ -31,10 +28,6 @@ interface DragState {
   label: string;
   x: number;
   y: number;
-}
-
-function stripMiddots(s: string): string {
-  return s.replace(/·/g, '');
 }
 
 export function UnscrambleSoundsGame() {
@@ -56,29 +49,18 @@ export function UnscrambleSoundsGame() {
 
   const current = questions[q];
 
-  // Sound chunks + their aligned IPA.
-  const sounds = useMemo(() => {
-    if (!current) return { chunks: [] as PhonicsChunk[], ipas: null as (string | null)[] | null };
-    // Drop any whitespace-only chunk (e.g. the space in a two-word phrase) so it
-    // doesn't render as an empty tile.
-    const chunks = splitChunks(current.word).chunks.filter((c) => c.text.trim() !== '');
-    const tempWord = { ...current, chunks };
-    const ipas = chunkPhonemes(tempWord);
-    return { chunks, ipas };
+  // The word's sound tiles, in the correct order.
+  const target = useMemo(
+    () => (current ? soundTiles(current) : []),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [current?.id]);
-
-  const target = sounds.chunks.map((c) => c.text).join('');
+    [current?.id],
+  );
 
   useEffect(() => {
     if (!current) return;
-    const built: Tile[] = sounds.chunks.map((c, i) => {
-      const ipa = sounds.ipas ? sounds.ipas[i] : null;
-      const label = ipa && ipa.length ? stripMiddots(ipa) : c.text;
-      return { id: i, ch: c.text, label, used: false };
-    });
+    const built: Tile[] = target.map((t, i) => ({ ...t, id: i, used: false }));
     let tiles = shuffle(built);
-    if (built.length > 1 && tiles.map((t) => t.ch).join('') === target) {
+    if (built.length > 1 && soundsInOrder(tiles, target)) {
       tiles = shuffle(tiles);
     }
     setSource(tiles);
@@ -141,8 +123,7 @@ export function UnscrambleSoundsGame() {
   };
 
   const check = () => {
-    const guess = answer.map((t) => t.ch).join('');
-    const isCorrect = guess === target;
+    const isCorrect = soundsInOrder(answer, target);
     if (isCorrect) {
       setScore((s) => s + 1);
       playCorrect();
@@ -193,7 +174,7 @@ export function UnscrambleSoundsGame() {
       </div>
 
       <div style={{ textAlign: 'center', marginTop: 16 }}>
-        <button className="btn btn-primary" disabled={answer.length !== sounds.chunks.length} onClick={check}>
+        <button className="btn btn-primary" disabled={answer.length !== target.length} onClick={check}>
           Check ✓
         </button>
       </div>

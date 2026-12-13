@@ -39,6 +39,8 @@ const SINGLE: Record<string, string> = {
   'u̇': 'ʊ',
   'u': 'ʌ',
   'ə': 'ə',
+  // superscript schwa marks a syllabic consonant ("ˈme-tᵊl" = metal); plain schwa for kids
+  'ᵊ': 'ə',
   'ŋ': 'ŋ',
   // consonants (identity for most)
   b: 'b', d: 'd', f: 'f', g: 'ɡ', h: 'h', j: 'dʒ', k: 'k', l: 'l',
