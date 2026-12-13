@@ -27,4 +27,14 @@ describe('mwToIpa', () => {
   it('keeps a leading stress mark', () => {
     expect(mwToIpa('ˈstär')).toBe('ˈstɑr');
   });
+
+  it('puts the stress mark before the stressed syllable, not the start', () => {
+    expect(mwToIpa('pə-ˈtā-tō')).toBe('pəˈteɪtoʊ'); // potato
+    expect(mwToIpa('pə-ˈlīt')).toBe('pəˈlaɪt'); // polite
+    expect(mwToIpa('ˌthər-ˈtēn')).toBe('θərˈtin'); // thirteen
+  });
+
+  it('leaves unstressed pronunciations without a mark', () => {
+    expect(mwToIpa('kat')).toBe('kæt');
+  });
 });

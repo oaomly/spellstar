@@ -97,8 +97,9 @@ export function mwToIpaTokens(mw: string): string[] {
   return tokens;
 }
 
-/** Full IPA string with primary-stress mark preserved at the front if present. */
+/** Full IPA string, with the primary-stress mark kept before its syllable (pə-ˈtā-tō -> pəˈteɪtoʊ). */
 export function mwToIpa(mw: string): string {
-  const stressed = mw.includes('ˈ') ? 'ˈ' : '';
-  return stressed + mwToIpaTokens(mw).join('');
+  const at = mw.indexOf('ˈ');
+  if (at < 0) return mwToIpaTokens(mw).join('');
+  return mwToIpaTokens(mw.slice(0, at)).join('') + 'ˈ' + mwToIpaTokens(mw.slice(at + 1)).join('');
 }
